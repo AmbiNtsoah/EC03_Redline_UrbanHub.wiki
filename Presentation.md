@@ -75,24 +75,20 @@ Ce microservice joue un rôle clé dans la gestion environnementale :
 ---
 
 ##  Prérequis pour le lancement local
+Vous deviez vous assurer que ces technologies sont bien installe et configure sur votre environnement de travail
+```
+| Outil | Version minimale |
+|---|---|
+| Python | 3.12 |
+| Poetry | 1.8+ |
+| Docker & Docker Compose | 24+ (optionnel) |
+| Git | 2.x |
+```
 
-### 1. Installer les dépendances
-
+Vérification rapide :
+ 
 ```bash
-poetry install
-```
-
-### 2. Build les dependances pour l'environement Docker
-```bash
-docker compose build
-```
-
-### 3. Lancer le container Docker
-```bash
-docker compose up
-```
-
-### 4. Acceder a la documentation du microservice
-```
-htttp://localhost:8006/docs
+python --version      # Python 3.12.x
+poetry --version      # Poetry 1.x.x
+docker --version      # Docker 24.x.x
 ```
