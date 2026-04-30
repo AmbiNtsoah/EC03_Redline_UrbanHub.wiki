@@ -35,7 +35,7 @@ Traitement d'evenement
 ### Rôle dans la chaîne :
 
 - **Collecte et Traitement** : reçoit les données brutes du `iot-collector-service`
-- **Transmission** : transmet des données fiables au `processing-service`
+- **Transmission** : transmet des données fiables au `traitement d'evenements`
 - **Impact** : évite la propagation de données erronées dans tout le système
 
 ---
