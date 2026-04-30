@@ -52,7 +52,7 @@ cd EC03_Redline_UrbanHub
 
  
 ```bash
-cd ms_validateur
+cd ms_validateur_capteur
 poetry install
 ```
  
