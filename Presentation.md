@@ -12,7 +12,6 @@ Ses responsabilités principales sont :
 - Valider que la valeur est exploitable (type et cohérence)
 - Appliquer des règles métier basées sur des seuils environnementaux
 - Classifier les données selon leur niveau de criticité :
-  - `normal`
   - `moderate`
   - `critical`
 - Enrichir les données avec :
